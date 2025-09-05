@@ -16,7 +16,7 @@ body {
 
 .left-panel {
   flex: 1;
-  background: url('/assets/tree.jpg') center/cover no-repeat;
+  background: url('assets/tree.jpg') center/cover no-repeat;
   color: white;
   display: flex;
   flex-direction: column;
