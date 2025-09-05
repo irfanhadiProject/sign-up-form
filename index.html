@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Sign Up</title>
+  </head>
+  <body>
+    <aside class="left-panel">
+      <div class="logo">
+        <img src="/assets/elf.png" />
+        <h1>Álfar</h1>
+      </div>
+      <div class="credit">
+        <a
+          href="https://www.flaticon.com/free-icon/elf_7674528?page=2&position=1&term=elf&origin=style-search&related_id=7674528"
+          title="fairy tale icons"
+        >
+          Fairy tale icons created by Freepik - Flaticon
+        </a>
+        <p>
+          Photo by
+          <a href="https://unsplash.com/@jeff_finley" title="Tall Tree"
+            >Jeff Finley</a
+          >
+          on Unsplash
+        </p>
+      </div>
+    </aside>
+    <main class="right-panel">
+      <section class="right-panel-layout">
+        <header>
+          <h1>
+            Not a real service. Totally imaginary. Yet somehow, it feels like
+            exactly what you need.
+          </h1>
+          <p>We know you&rsquo;re curious… admit it.</p>
+        </header>
+
+        <section class="sign-in-layout">
+          <form id="myform" action="/submit" method="post">
+            <h2>Let&rsquo;s do this!</h2>
+            <div class="form-layout">
+              <div class="form-group">
+                <div class="item">
+                  <label for="first-name">First Name </label>
+                  <input
+                    type="text"
+                    id="first-name"
+                    placeholder="Irfan"
+                    required
+                  />
+                </div>
+                <div class="item">
+                  <label for="last-name">Last Name</label>
+                  <input
+                    type="text"
+                    id="last-name"
+                    placeholder="Hadi"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <div class="item">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="test@email.com"
+                    required
+                  />
+                </div>
+                <div class="item">
+                  <label for="phone-number">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="phone-number"
+                    placeholder="0123456789"
+                    pattern="[0-9]{10,15}"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <div class="item">
+                  <label for="password">Password</label>
+                  <input
+                    type="password"
+                    id="password"
+                    placeholder="password"
+                    required
+                  />
+                </div>
+                <div class="item">
+                  <label for="confirm-password">Confirm Password</label>
+                  <input
+                    type="password"
+                    id="confirm-password"
+                    placeholder="password"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+          </form>
+          <button type="submit" form="myform">Create Account</button>
+          <p>Already have an account? <a href="#">Log in</a></p>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
